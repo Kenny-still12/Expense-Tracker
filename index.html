@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="app.js" defer></script>
+    <script src="sorting.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="input-container" id="input-container">
+            <div class="title">
+                <h1>Expense Tracker</h1>
+            </div>
+
+            <div class="add-expense-input">
+                <input class="input-field" type="text" id="input-title" placeholder="Title" />
+                <input class="input-field" type="number" id="input-amount" placeholder="Amount" />
+                <select class="input-field" name="category" id="category">
+                    <option value="food">Food</option>
+                    <option value="bill">Bill</option>
+                    <option value="entertainment">Entertainment</option>
+                </select>
+                <input class="input-field" type="date" id="input-date" />
+                <button id="add-btn">Submit</button>
+            </div>
+            <div class="error-message hidden">
+                <p>please input all fields</p>
+            </div>
+        </div>
+
+        <div class="expense-container">
+            <h2>Expenses</h2>
+            <!-- This is where we place expenses using DOMs -->
+            <div class="expense-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Amount</th>
+                            <th>Category</th>
+                            <th>Date</th>
+                            <th>manipulation</th>
+                        </tr>
+                    </thead>
+                    <tbody id="expense-list"></tbody>
+                </table>
+            </div>
+            <div class="manipulation-container">
+                <div class="total-container">
+                    <p> Total Amount: $<span id="total-amount"></span></p>
+                </div>
+                <div class="dropdown">
+                    <button class="drop-btn">Sort</button>
+                    <div class="content">
+                        <button class="content-btn no-sort" id="sort-title">title</button>
+                        <button class="content-btn no-sort" id="sort-amount">amount</button>
+
+                        <div class="submenu">
+                            <button class="content-btn no-sort" id="sort-category">category ></button>
+
+                            <div class="secondary-dropdown">
+                                <button class="content-btn no-sort" id="sort-food">food</button>
+                                <button class="content-btn no-sort" id="sort-bill">bill</button>
+                                <button class="content-btn no-sort" id="sort-entertainment">entertainment</button>
+                                <button class="content-btn no-sort" id="sort-all">All</button>
+
+                            </div>
+                        </div>
+                        <button class="content-btn no-sort" id="sort-date">Date</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+</body>
+
+</html>
