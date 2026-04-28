@@ -67,11 +67,11 @@ body {
 }
 
 button {
-    width: 75px;
-    padding: 0.5rem 1rem;
+    padding: 8px 12px;
     cursor: pointer;
     background-color: aquamarine;
     border: none;
+    border-radius: 10px;
 }
 
 button:hover {
@@ -113,22 +113,22 @@ table {
 }
 
 th {
-    padding: 0.5em;
+    padding: 1em;
 }
 
 td {
     padding: 15px;
-    font-size: 0.75rem;
+    font-size: 0.875rem;
 }
 
 th,
 td {
     text-align: left;
-    border: 1px solid white;
+    border-top: 1px solid white;
 }
 
 .delete-btn {
-    padding: 2.5px;
+    padding: 8px 12px;
     background-color: white;
     border: none;
 }
@@ -141,7 +141,7 @@ td {
 }
 
 .drop-btn {
-    padding: 0.25em 0.5rem;
+    padding: 8px 18px;
     border: none;
     cursor: pointer;
     text-align: center;
